@@ -25,4 +25,8 @@ I build and run small tools, containers, and experiments around my homelab and B
 | [Clowys_ToolBox](https://github.com/svensons001/Clowys_ToolBox) | Tools |
 | [External_Tools](https://github.com/svensons001/External_Tools) | External tools |
 
+## Contact
+
+[Email](mailto:svensons001@gmail.com)
+
 > 🧪 **Note:** Many projects are experimental and not intended for production use. Please check the notes in each repository.
