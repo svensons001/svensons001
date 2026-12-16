@@ -10,18 +10,13 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ---
 
-## Selected projects
+## Pinned repositories
 
-| Project | Description |
-| --- | --- |
-| [BTC Tool Miner](https://github.com/svensons001/BTC_Tool_Miner) | Experimental Bitcoin miner |
-| [OC_CHAT](https://github.com/svensons001/OC_CHAT) | Encrypted chat for OpenClaw instances |
-| [Clowy’s ToolBox](https://github.com/svensons001/Clowys_ToolBox) | Useful tools and projects |
-| [Proxmox BTC Miner Helper](https://github.com/svensons001/proxmox-btcminer-helper) | Helper for a BTC miner LXC |
-| [OpenRGB Docker](https://github.com/svensons001/OpenRGB-Docker) | OpenRGB Docker deployment |
+- [interagentic-workflow](https://github.com/svensons001/interagentic-workflow)
+- [OC_CHAT_COMPILATION](https://github.com/svensons001/OC_CHAT_COMPILATION)
+- [OC_BTC_Mining_Compilation](https://github.com/svensons001/OC_BTC_Mining_Compilation)
+- [Clowy_Originals](https://github.com/svensons001/Clowy_Originals)
+- [Clowys_ToolBox](https://github.com/svensons001/Clowys_ToolBox)
+- [External_Tools](https://github.com/svensons001/External_Tools)
 
 > 🧪 **Note:** Many projects are experimental and not intended for production use. Please check the notes in each repository.
-
-## Find me online
-
-[GitHub](https://github.com/svensons001) · [X](https://x.com/svensons001) · [Bluesky](https://bsky.app/profile/sven-de79.bsky.social)
