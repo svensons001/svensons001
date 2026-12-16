@@ -27,6 +27,12 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ## Contact
 
-[Email](mailto:svensons001@gmail.com) · [Instagram](https://www.instagram.com/svensons001/) · [Facebook](https://www.facebook.com/profile.php?id=61593647750162) · [Bluesky](https://bsky.app/profile/sven-de79.bsky.social) · [X](https://x.com/svensons001)
+[Email](mailto:svensons001@gmail.com)
+
+<a href="https://www.instagram.com/svensons001/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="24"></a>
+<a href="https://www.facebook.com/profile.php?id=61593647750162" title="Facebook"><img src="https://cdn.simpleicons.org/facebook/0866FF" alt="Facebook" width="24"></a>
+<a href="https://bsky.app/profile/sven-de79.bsky.social" title="Bluesky"><img src="https://cdn.simpleicons.org/bluesky/0285FF" alt="Bluesky" width="24"></a>
+<a href="https://x.com/svensons001" title="X"><img src="https://cdn.simpleicons.org/x/000000" alt="X" width="24"></a>
+<a href="https://www.youtube.com/@SvenHotzkow" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="24"></a>
 
 > 🧪 **Note:** Many projects are experimental and not intended for production use. Please check the notes in each repository.
