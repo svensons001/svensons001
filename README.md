@@ -27,6 +27,6 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ## Contact
 
-[Email](mailto:svensons001@gmail.com)
+[Email](mailto:svensons001@gmail.com) · [Instagram](https://www.instagram.com/svensons001/) · [Facebook](https://www.facebook.com/profile.php?id=61593647750162) · [Bluesky](https://bsky.app/profile/sven-de79.bsky.social) · [X](https://x.com/svensons001)
 
 > 🧪 **Note:** Many projects are experimental and not intended for production use. Please check the notes in each repository.
