@@ -1,14 +1,18 @@
-<img align="left" src="assets/oc-chat-logo.png" alt="Sven's logo" width="110">
-
-# Hi, I'm Sven 👋
-
-**Self-hosting · Bitcoin & Lightning · OpenClaw · practical tools**
+<table>
+  <tr>
+    <td width="130" valign="top">
+      <img src="assets/oc-chat-logo.png" alt="Sven's logo" width="110">
+    </td>
+    <td valign="middle">
+      <h1>Hi, I'm Sven 👋</h1>
+      <p><strong>Self-hosting · Bitcoin &amp; Lightning · OpenClaw · practical tools</strong></p>
+    </td>
+  </tr>
+</table>
 
 I build and run small tools, containers, and experiments around my homelab and Bitcoin projects. This is where I share things I use, explore, or document for others.
 
-<br clear="left">
-
----
+<hr>
 
 ## Pinned repositories
 
