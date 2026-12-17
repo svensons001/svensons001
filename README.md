@@ -48,7 +48,8 @@ I build and run small tools, containers, and experiments around my homelab and B
         <a href="https://www.soundon.global/">SoundOn website</a>
       </td>
       <td valign="top">
-        <p align="center"><a href="https://openclaw.ai/" title="OpenClaw">OpenClaw</a></p>
+        <p align="center"><a href="https://openclaw.ai/" title="OpenClaw"><img src="https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/pixel-lobster.svg" alt="OpenClaw lobster logo" width="64"></a></p>
+        <a href="https://openclaw.ai/">OpenClaw website</a>
       </td>
     </tr>
   </tbody>
