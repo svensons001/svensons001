@@ -37,16 +37,14 @@ I build and run small tools, containers, and experiments around my homelab and B
   <tbody>
     <tr>
       <td valign="top">
-        <a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a>
-        <br><br>
+        <p align="center"><a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a></p>
         <a href="https://polyformproject.org/">Project</a> ·
         <a href="https://polyformproject.org/licenses/">Licence catalogue</a> ·
         <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">Noncommercial 1.0.0</a> ·
         <a href="https://github.com/polyformproject/polyform-logo">Logo files</a>
       </td>
       <td valign="top">
-        <a href="https://www.soundon.global/" title="SoundOn"><img src="https://www.soundon.global/favicon.ico" alt="SoundOn logo" width="64"></a>
-        <br><br>
+        <p align="center"><a href="https://www.soundon.global/" title="SoundOn"><img src="https://www.soundon.global/favicon.ico" alt="SoundOn logo" width="64"></a></p>
         <a href="https://www.soundon.global/">SoundOn website</a>
       </td>
     </tr>
