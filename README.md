@@ -30,7 +30,7 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ## Licensing & media
 
-<a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a>
+<a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.soundon.global/" title="SoundOn"><strong>SoundOn ↗</strong></a>
 
 - [PolyForm Project](https://polyformproject.org/)
 - [PolyForm licence catalogue](https://polyformproject.org/licenses/)
