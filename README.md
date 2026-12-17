@@ -30,12 +30,28 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ## Licensing & media
 
-<a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.soundon.global/" title="SoundOn"><strong>SoundOn ↗</strong></a>
-
-- [PolyForm Project](https://polyformproject.org/)
-- [PolyForm licence catalogue](https://polyformproject.org/licenses/)
-- [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)
-- [Official PolyForm logo files](https://github.com/polyformproject/polyform-logo)
+<table>
+  <thead>
+    <tr><th>PolyForm</th><th>SoundOn</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a>
+        <br><br>
+        <a href="https://polyformproject.org/">Project</a> ·
+        <a href="https://polyformproject.org/licenses/">Licence catalogue</a> ·
+        <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">Noncommercial 1.0.0</a> ·
+        <a href="https://github.com/polyformproject/polyform-logo">Logo files</a>
+      </td>
+      <td valign="top">
+        <a href="https://www.soundon.global/" title="SoundOn"><img src="https://www.soundon.global/favicon.ico" alt="SoundOn logo" width="64"></a>
+        <br><br>
+        <a href="https://www.soundon.global/">SoundOn website</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 > **Licensing note:** PolyForm’s published standard licences are designed for software source code. For artwork and other media, check the licence scope and any third-party rights separately.
 
