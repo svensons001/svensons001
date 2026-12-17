@@ -28,4 +28,15 @@ I build and run small tools, containers, and experiments around my homelab and B
 <a href="https://x.com/svensons001" title="X"><img src="https://cdn.simpleicons.org/x/000000" alt="X" width="24"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.youtube.com/@SvenHotzkow" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="24"></a>
 
+## Licensing & media
+
+<a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a>
+
+- [PolyForm Project](https://polyformproject.org/)
+- [PolyForm licence catalogue](https://polyformproject.org/licenses/)
+- [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)
+- [Official PolyForm logo files](https://github.com/polyformproject/polyform-logo)
+
+> **Licensing note:** PolyForm’s published standard licences are designed for software source code. For artwork and other media, check the licence scope and any third-party rights separately.
+
 > 🧪 **Note:** Many projects are experimental and not intended for production use. Please check the notes in each repository.
