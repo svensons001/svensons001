@@ -2,7 +2,7 @@
 
 # Hi, I'm Sven 👋
 
-**Self-hosting · Lightning · OpenClaw · practical tools**
+**Self-hosting · OpenClaw · practical tools**
 
 I build and run small tools, containers, and experiments around my homelab projects. This is where I share things I use, explore, or document for others.
 
