@@ -10,20 +10,15 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ## Pinned repositories
 
-<table width="90%">
-  <thead>
-    <tr><th>Repository</th><th>Focus</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><a href="https://github.com/svensons001/Clawsweeper_Copilot_Clowy">Clawsweeper Copilot Clowy</a></td><td>Clowy's Copilot-powered Clawsweeper</td></tr>
-    <tr><td><a href="https://github.com/svensons001/interagentic-workflow">interagentic-workflow</a></td><td>Agent workflows</td></tr>
-    <tr><td><a href="https://github.com/svensons001/OC_CHAT_COMPILATION">OC_CHAT_COMPILATION</a></td><td>OC_CHAT</td></tr>
-    <tr><td><a href="https://github.com/svensons001/OC_BTC_Mining_Compilation">OC_BTC_Mining_Compilation</a></td><td>Bitcoin mining</td></tr>
-    <tr><td><a href="https://github.com/svensons001/Clowy_Originals">Clowy_Originals</a></td><td>Clowy originals</td></tr>
-    <tr><td><a href="https://github.com/svensons001/Clowys_ToolBox">Clowys_ToolBox</a></td><td>Tools</td></tr>
-    <tr><td><a href="https://github.com/svensons001/External_Tools">External_Tools</a></td><td>External tools</td></tr>
-  </tbody>
-</table>
+| Repository | Focus |
+| --- | --- |
+| [interagentic-workflow](https://github.com/svensons001/interagentic-workflow) | Agent workflows |
+| [OC_CHAT_COMPILATION](https://github.com/svensons001/OC_CHAT_COMPILATION) | OC_CHAT |
+| [OC_BTC_Mining_Compilation](https://github.com/svensons001/OC_BTC_Mining_Compilation) | Bitcoin mining |
+| [Clowy_Originals](https://github.com/svensons001/Clowy_Originals) | Clowy originals |
+| [Clowys_ToolBox](https://github.com/svensons001/Clowys_ToolBox) | Tools |
+| [Clawsweeper Copilot Clowy](https://github.com/svensons001/Clawsweeper_Copilot_Clowy) | **Clowy's Copilot-powered Clawsweeper** |
+| [External_Tools](https://github.com/svensons001/External_Tools) | External tools |
 
 ## Contact
 
