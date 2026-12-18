@@ -28,7 +28,32 @@ I build and run small tools, containers, and experiments around my homelab and B
 <a href="https://x.com/svensons001" title="X"><img src="https://cdn.simpleicons.org/x/000000" alt="X" width="24"></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.youtube.com/@SvenHotzkow" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="24"></a>
 
-[![PolyForm Project](https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg)](https://polyformproject.org/ "PolyForm Project")
+## Licensing & media
+
+<table>
+  <thead>
+    <tr><th>PolyForm</th><th>SoundOn</th><th>OpenClaw</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <p align="center"><a href="https://polyformproject.org/" title="PolyForm Project"><img src="https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg" alt="PolyForm Project logo" width="180"></a></p>
+        <a href="https://polyformproject.org/">Project</a> ·
+        <a href="https://polyformproject.org/licenses/">Licence catalogue</a> ·
+        <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">Noncommercial 1.0.0</a> ·
+        <a href="https://github.com/polyformproject/polyform-logo">Logo files</a>
+      </td>
+      <td valign="top">
+        <p align="center"><a href="https://www.soundon.global/" title="SoundOn"><img src="https://www.soundon.global/favicon.ico" alt="SoundOn logo" width="64"></a></p>
+        <a href="https://www.soundon.global/">SoundOn website</a>
+      </td>
+      <td valign="top">
+        <p align="center"><a href="https://openclaw.ai/" title="OpenClaw"><img src="https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/pixel-lobster.svg" alt="OpenClaw lobster logo" width="64"></a></p>
+        <a href="https://openclaw.ai/">OpenClaw website</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 > **Licensing note:** PolyForm’s published standard licences are designed for software source code. For artwork and other media, check the licence scope and any third-party rights separately.
 
