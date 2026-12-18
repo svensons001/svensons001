@@ -12,12 +12,12 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 | Repository | Focus |
 | --- | --- |
+| [Clawsweeper Copilot Clowy](https://github.com/svensons001/Clawsweeper_Copilot_Clowy) | Clowy's Copilot-powered Clawsweeper |
 | [interagentic-workflow](https://github.com/svensons001/interagentic-workflow) | Agent workflows |
 | [OC_CHAT_COMPILATION](https://github.com/svensons001/OC_CHAT_COMPILATION) | OC_CHAT |
 | [OC_BTC_Mining_Compilation](https://github.com/svensons001/OC_BTC_Mining_Compilation) | Bitcoin mining |
 | [Clowy_Originals](https://github.com/svensons001/Clowy_Originals) | Clowy originals |
 | [Clowys_ToolBox](https://github.com/svensons001/Clowys_ToolBox) | Tools |
-| [Clawsweeper Copilot Clowy](https://github.com/svensons001/Clawsweeper_Copilot_Clowy) | Clowy's Copilot-powered Clawsweeper |
 | [External_Tools](https://github.com/svensons001/External_Tools) | External tools |
 
 ## Contact
