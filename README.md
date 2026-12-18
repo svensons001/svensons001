@@ -22,12 +22,7 @@ I build and run small tools, containers, and experiments around my homelab and B
 
 ## Contact
 
-<a href="mailto:svensons001@gmail.com" title="Email"><img src="assets/email-at.svg" alt="Email" width="24"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/svensons001/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="24"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.facebook.com/profile.php?id=61593647750162" title="Facebook"><img src="https://cdn.simpleicons.org/facebook/0866FF" alt="Facebook" width="24"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://bsky.app/profile/sven-de79.bsky.social" title="Bluesky"><img src="https://cdn.simpleicons.org/bluesky/0285FF" alt="Bluesky" width="24"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://x.com/svensons001" title="X"><img src="https://cdn.simpleicons.org/x/000000" alt="X" width="24"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.youtube.com/@SvenHotzkow" title="YouTube"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" width="24"></a>
+[Email](mailto:svensons001@gmail.com) · [Instagram](https://www.instagram.com/svensons001/) · [Facebook](https://www.facebook.com/profile.php?id=61593647750162) · [Bluesky](https://bsky.app/profile/sven-de79.bsky.social) · [X](https://x.com/svensons001) · [YouTube](https://www.youtube.com/@SvenHotzkow)
 
 [![PolyForm Project](https://raw.githubusercontent.com/polyformproject/polyform-logo/main/logo.svg)](https://polyformproject.org/ "PolyForm Project")
 
