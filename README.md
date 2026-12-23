@@ -8,6 +8,16 @@ I build and run small tools, containers, and experiments around my homelab proje
 
 <hr>
 
+## Latest release
+
+[![Raumdruck III (Minimal Pressure) — cover, click for direct play](assets/raumdruck-iii-thumb.jpg)](https://github.com/svensons001/Raumdruck-III/discussions/1)
+
+**[Raumdruck III (Minimal Pressure)](https://github.com/svensons001/Raumdruck-III)** · 128 BPM · f-Moll · 3:17 · [▶ direct play](https://github.com/svensons001/Raumdruck-III/discussions/1)
+
+EN: Minimal house / deep house — one bass motif, silence as an element; pressure through space, not density.
+DE: Minimal House / Deep House — ein Bassmotiv, Stille als Element; Druck durch Raum statt Dichte.
+Credits: Sven · Produced in collaboration with Clowy.
+
 ## Pinned repositories
 
 | Repository | Focus |
