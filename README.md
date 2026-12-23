@@ -10,6 +10,16 @@ I build and run small tools, containers, and experiments around my homelab proje
 
 ## Latest release
 
+[![Afterlife — cover, click to open repo](assets/afterlife-thumb.jpg)](https://github.com/svensons001/Afterlife)
+
+**[Afterlife](https://github.com/svensons001/Afterlife)** · 118 BPM · a-Moll · 3:33 · [▶ direct play](https://github.com/svensons001/Afterlife/discussions/1)
+
+EN: Synthpop — a sequencer loop grown into a song; hook motif, gated snare, fast-vocal lead without vocals.
+DE: Synthpop — aus einem Sequencer-Loop gewachsener Song; Hook-Motiv, Gated-Snare, Fast-Vocal-Lead ohne Vocals.
+Credits: Sven · Produced in collaboration with Clowy.
+
+## Previous release
+
 [![Raumdruck III (Minimal Pressure) — cover, click to open repo](assets/raumdruck-iii-thumb.jpg)](https://github.com/svensons001/Raumdruck-III)
 
 **[Raumdruck III (Minimal Pressure)](https://github.com/svensons001/Raumdruck-III)** · 128 BPM · f-Moll · 3:17 · [▶ direct play](https://github.com/svensons001/Raumdruck-III/discussions/1)
