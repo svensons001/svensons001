@@ -65,7 +65,7 @@ Credits: Sven · Produced in collaboration with Clowy.
       </td>
       <td valign="top">
         <p align="center"><a href="https://distrokid.com/" title="DistroKid (music distribution)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/distrokid-logo-dark.svg"><img src="assets/distrokid-logo.svg" alt="DistroKid (music distribution)" width="64"></picture></a></p>
-        DistroKid — music distribution
+        <a href="https://distrokid.com/" title="DistroKid (music distribution)">DistroKid — music distribution</a>
       </td>
     </tr>
   </tbody>
