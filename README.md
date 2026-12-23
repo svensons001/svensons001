@@ -44,7 +44,7 @@ Credits: Sven · Produced in collaboration with Clowy.
 
 <table>
   <thead>
-    <tr><th>PolyForm</th><th>SoundOn</th><th>OpenClaw</th></tr>
+    <tr><th>PolyForm</th><th>SoundOn</th><th>OpenClaw</th><th>DistroKid</th></tr>
   </thead>
   <tbody>
     <tr>
@@ -62,6 +62,10 @@ Credits: Sven · Produced in collaboration with Clowy.
       <td valign="top">
         <p align="center"><a href="https://openclaw.ai/" title="OpenClaw"><img src="https://openclaw.ai/brand/openclaw-mascot.svg" alt="OpenClaw lobster logo" width="64"></a></p>
         <a href="https://openclaw.ai/">OpenClaw website</a>
+      </td>
+      <td valign="top">
+        <p align="center"><a href="https://distrokid.com/" title="DistroKid (music distribution)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/distrokid-logo-dark.svg"><img src="assets/distrokid-logo.svg" alt="DistroKid (music distribution)" width="64"></picture></a></p>
+        DistroKid — music distribution
       </td>
     </tr>
   </tbody>
