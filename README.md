@@ -81,6 +81,6 @@ Credits: Sven · Produced in collaboration with Clowy.
   </tbody>
 </table>
 
-> **Licensing note:** PolyForm’s published standard licences are designed for software source code. For artwork and other media, check the licence scope and any third-party rights separately.
+MIT License - Copyright (c) 2026 Sven Hotzkow
 
 > 🧪 **Note:** Many projects are experimental and not intended for production use. Please check the notes in each repository.
