@@ -8,22 +8,6 @@ I build and run small tools, containers, and experiments around my homelab proje
 
 <hr>
 
-## Latest release
-
-**[Afterlife](https://github.com/svensons001/Afterlife)** · 118 BPM · a-Moll · 3:33 · [▶ direct play](https://github.com/svensons001/Afterlife/discussions/1)
-
-EN: Synthpop — a sequencer loop grown into a song; hook motif, gated snare, fast-vocal lead without vocals.
-DE: Synthpop — aus einem Sequencer-Loop gewachsener Song; Hook-Motiv, Gated-Snare, Fast-Vocal-Lead ohne Vocals.
-Credits: Sven · Produced in collaboration with Clowy.
-
-## Previous release
-
-**[Raumdruck III (Minimal Pressure)](https://github.com/svensons001/Raumdruck-III)** · 128 BPM · f-Moll · 3:17 · [▶ direct play](https://github.com/svensons001/Raumdruck-III/discussions/1)
-
-EN: Minimal house / deep house — one bass motif, silence as an element; pressure through space, not density.
-DE: Minimal House / Deep House — ein Bassmotiv, Stille als Element; Druck durch Raum statt Dichte.
-Credits: Sven · Produced in collaboration with Clowy.
-
 ## Pinned repositories
 
 | Repository | Focus |
